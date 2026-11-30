@@ -46,3 +46,9 @@ lightsketch render prism.lsk -o prism.png
 
 To work with an AI agent, choose **File → Connect an Agent** in the editor: it shows how to set up the
 command-line tool or the MCP server, and the skill file that teaches the agent the scene format.
+
+## Report a problem
+
+In the app, **Help → Report a Problem…** opens a new issue here with the version, browser and GPU
+filled in. You can also [open an issue](../../issues/new) directly; a screenshot or the `.lsk`
+scene helps.

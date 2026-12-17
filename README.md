@@ -1,5 +1,7 @@
 # Lightsketch Studio
 
+[![Downloads](https://img.shields.io/github/downloads/Lightsketch-Studio/Lightsketch-Studio-Releases/total?color=blue)](https://github.com/Lightsketch-Studio/Lightsketch-Studio-Releases/releases)
+
 Lightsketch Studio is a 2D spectral light-transport renderer with a vector editor: place lasers,
 lamps, lenses, prisms and mirrors and watch light paint rainbows, caustics and reflections. A
 command-line tool and an MCP server let AI agents build and render scenes too.
